@@ -1,6 +1,6 @@
-Q1: How does your DBContext derived class find the database?
+Q1: How does your DBCSet derived class find the database?
 
-A:  the DBContext derived class finds the database through a connection string.
+A:  the DBSet derived class finds the database through a connection string.
 
 Q2: Where are ConnectionStrings stored?
 

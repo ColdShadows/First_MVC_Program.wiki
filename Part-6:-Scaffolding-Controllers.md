@@ -1,6 +1,6 @@
 Q1: What file handles validation for numbers in this application?
 
-A: Validation is checked in the ModelState.IsValid.
+A: validation is handled in the Create.cshtml, and Edit.cshtml files.
 
 Q2: What is the razor directive to repeat each movie?
 
